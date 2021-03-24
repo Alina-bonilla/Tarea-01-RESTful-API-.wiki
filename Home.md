@@ -11,7 +11,7 @@ Esta es la wiki de la tarea 01 del curso Bases de datos II.
 
 # Índice 
 
-[1. Introducción](https://github.com/Alina-bonilla/Tarea-01-RESTful-API-/wiki/Introducci%C3%B3n)
+[1. Introducción](https://github.com/Alina-bonilla/Tarea-01-RESTful-API-/wiki/1.-Introducci%C3%B3n)
 
 [2. Instalaciones necesarias](https://github.com/Alina-bonilla/Tarea-01-RESTful-API-/wiki/2.-Instalaciones-necesarias)
 

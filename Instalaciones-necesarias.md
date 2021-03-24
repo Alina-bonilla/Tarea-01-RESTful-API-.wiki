@@ -1,0 +1,1 @@
+Para el desarrollo de esta tarea se tuvieron que instalar una serie de programas. A continuación se presentan los pasos para realizar la instalación de cada programa:

@@ -3,11 +3,11 @@ Esta es la wiki de la tarea 01 del curso Bases de datos II.
 
 **Elaborado por:** 
 
-Bonilla Espinoza, Alina
+* Bonilla Espinoza, Alina
 
-Cruz Elizondo, Andy
+* Cruz Elizondo, Andy
 
-Lara Oses, Froylan 
+* Lara Oses, Froylan 
 
 # Índice 
 

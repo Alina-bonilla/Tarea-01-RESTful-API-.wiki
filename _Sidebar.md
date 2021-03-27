@@ -13,6 +13,7 @@
 
 * [2.1 Instalación de PostgreSQL](https://github.com/Alina-bonilla/Tarea-01-RESTful-API-/wiki/2.1-Instalaci%C3%B3n-de-PostgreSQL)
 * [2.2 Iniciando un servidor Express](https://github.com/Alina-bonilla/Tarea-01-RESTful-API-/wiki/2.2-Iniciando-el-servidor-Express)
+* [2.3 ](https://github.com/Alina-bonilla/Tarea-01-RESTful-API-/wiki/2.3-Conectar-la-base-de-datos-desde-Node.js)
 
 [3. Base de datos](https://github.com/Alina-bonilla/Tarea-01-RESTful-API-/wiki/3.-Base-de-datos)
 
